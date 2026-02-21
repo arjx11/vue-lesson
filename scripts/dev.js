@@ -18,7 +18,7 @@ console.log(argv);
 const entry = resolve(__dirname, `../packages/${target}/src/index.ts`);
 const pkg = require(`../packages/${target}/package.json`);
 
-console.log(__filename, __dirname);
+//console.log(__filename, __dirname);
 console.log(entry, 1, resolve(__dirname, `../packages/${target}/dist/${target}.js`));
 
 esbuild.context({
